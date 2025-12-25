@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>멈춰 있는 순간을 줄이기 위해</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      --text: #0f172a;
+      --subtext: #475569;
+      --line: #e5e7eb;
+      --bg: #ffffff;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59,130,246,0.15);
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+    }
+
+    .hero {
+      padding: 120px 24px 100px;
+      background:
+        radial-gradient(
+          600px 200px at 50% 0%,
+          var(--accent-soft),
+          transparent 70%
+        );
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 34px;
+      font-weight: 700;
+      margin-bottom: 32px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--subtext);
+      margin: 12px 0;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-top: 64px;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-top: 40px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 12px 0;
+      color: var(--subtext);
+    }
+
+    .divider {
+      border-top: 1px solid var(--line);
+      margin: 72px 0;
+    }
+
+    .product {
+      margin-top: 32px;
+    }
+
+    .cta {
+      margin-top: 64px;
+      padding: 28px;
+      border-radius: 14px;
+      background: linear-gradient(
+        180deg,
+        #ffffff,
+        #f8fafc
+      );
+      border: 1px solid var(--line);
+    }
+
+    .cta a {
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .note {
+      margin-top: 64px;
+      font-size: 14px;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero">
+    <h1>멈춰 있는 순간을 줄이기 위해</h1>
+
+    <p>
+      고객 메시지를 열어놓고,<br />
+      답장을 쓰지 못한 채<br />
+      커서만 몇 분째 보고 있었던 적이 있다면.
+    </p>
+
+    <p>
+      할 일은 많은데<br />
+      지금 뭘 먼저 해야 할지 몰라<br />
+      괜히 다른 창만 열어본 적이 있다면.
+    </p>
+
+    <p>
+      지금 보고 있는 화면에서<br />
+      다음으로 뭘 눌러야 할지 몰라<br />
+      아무것도 하지 못한 순간이 있다면.
+    </p>
+  </section>
+
+  <main class="container">
+
+    <p>
+      그런 멈춤은 게으름 때문도,<br />
+      능력 부족 때문도 아닙니다.
+    </p>
+
+    <p>
+      대부분의 경우,<br />
+      <strong>판단이 필요한 순간</strong>이기 때문입니다.
+    </p>
+
+    <h2>그래서 만든 것들</h2>
+
+    <div class="product">
+      <h3>파랑이 (PetalBot Blue)</h3>
+      <p>어떤 태도로 답해야 할지 막히는 순간에 불러보는 버튼입니다.</p>
+    </div>
+
+    <div class="product">
+      <h3>빨강이 (PetalBot Red)</h3>
+      <p>지금 이 화면에서 다음으로 뭘 해야 할지 헷갈릴 때 쓰입니다.</p>
+    </div>
+
+    <div class="product">
+      <h3>노랑이 (PetalBot Yellow)</h3>
+      <p>결정을 미루느라 아무것도 못 할 때, 다음 행동 1개를 정합니다.</p>
+    </div>
+
+    <div class="product">
+      <h3>EIDOS</h3>
+      <p>이 모든 버튼이 과하지 않게 개입하도록 조율하는 환경입니다.</p>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="cta">
+      <p>
+        가장 가볍게 써볼 수 있는 건 <strong>파랑이</strong>입니다.
+      </p>
+      <a href="#">파랑이 조용히 써보기 →</a>
+    </div>
+
+    <p class="note">
+      이 페이지는 모든 사람을 위한 소개가 아닙니다.<br />
+      멈춰 있는 순간이 익숙한 사람을 위한 페이지입니다.
+    </p>
+
+  </main>
+</body>
+</html>
